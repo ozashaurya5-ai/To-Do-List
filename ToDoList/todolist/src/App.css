@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #134e5e, #71b280);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Main Card ===== */
+.home {
+  width: 360px;
+  padding: 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== Title ===== */
+.home h2 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+/* ===== Create Form (FIXED) ===== */
+.create_form {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 90px 1fr 70px;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.create_form input,
+.create_form select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 13px;
+}
+
+.create_form input::placeholder {
+  color: #eee;
+}
+
+.create_form select option {
+  color: #000;
+}
+
+.create_form input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+.create_form button {
+  border-radius: 10px;
+  border: none;
+  background: #0d6efd;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.create_form button:hover {
+  background: #0b5ed7;
+}
+
+/* ===== Filters ===== */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.filters button {
+  flex: 1;
+  padding: 6px 0;
+  border-radius: 20px;
+  border: none;
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* ===== Task Card ===== */
+.task {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 14px;
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===== Left Section ===== */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.checkbox p {
+  font-size: 14px;
+}
+
+small {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+/* ===== Icons ===== */
+.icon {
+  font-size: 15px;
+  color: #00eaff;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions .icon {
+  cursor: pointer;
+}
+
+.actions .icon:last-child {
+  color: #ff4d4d;
+}
+
+/* ===== Completed ===== */
+.line_through {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* ===== No Record ===== */
+.home p {
+  text-align: center;
+  margin-top: 10px;
+  color: #eee;
+  opacity: 0.7;
+}
